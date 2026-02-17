@@ -1,47 +1,45 @@
-👋 Hi, I'm Haran — Aspiring Data Analyst
+👋 Hi, I’m Haran — Junior Data Analyst
 
+I’m an aspiring Data Analyst who recently completed a 6-week data technician bootcamp, where I worked across Excel, SQL, Python and visualisation tools to analyse real datasets and build dashboards.
 
-🙋 About Me
-I'm a passionate and driven Data Analyst who has completed an intensive 6-week data technician bootcamp, gaining hands-on experience across the full data stack — from cleaning raw data in Excel to building cloud solutions in Azure.
-I love turning messy data into clear, actionable insights that help businesses make better decisions.
+I particularly enjoy working in Excel — cleaning messy data, building PivotTables, and turning raw spreadsheets into something clear and useful for decision-making.
 
-🔍 Currently building my data portfolio
-📊 Favourite tool: Microsoft Excel
-🌱 Always learning something new in the data world
-💼 Open to Junior Data Analyst opportunities
-
+I’m currently building my portfolio and looking for my first Junior Data Analyst role where I can keep developing my skills and contribute to real business problems.
 
 🛠️ Tools & Technologies
-CategoryTools📊 SpreadsheetsMicrosoft Excel (PivotTables, VLOOKUP, Dashboards)📈 VisualisationTableau, Power BI🗄️ DatabasesSQL (MySQL Workbench)🐍 ProgrammingPython (Pandas, Matplotlib)☁️ CloudMicrosoft Azure🌐 PortfolioGitHub, Google Sites
 
-📁 My Projects
-📊 Excel Data Analysis
+Excel: PivotTables, VLOOKUP/XLOOKUP, dashboards, data cleaning
 
-Cleaned and analysed real-world datasets using Excel. Created dashboards with PivotTables, charts, and KPIs to present findings clearly.
+SQL: joins, aggregations, filtering and querying relational data
 
+Tableau & Power BI: interactive dashboards and visual storytelling
 
-📈 Tableau & Power BI Dashboards
+Python: Pandas and Matplotlib for analysis and automation
 
-Built interactive dashboards to visualise trends and patterns. Used filters, calculated fields, and storytelling techniques to communicate insights.
+Azure: cloud data fundamentals and Azure SQL
 
+GitHub & Google Sites: project portfolio
 
-🗄️ SQL Database Projects
+📁 Projects
 
-Designed and queried relational databases. Used JOINs, GROUP BY, subqueries and more to extract meaningful data.
+Excel Data Analysis
+Cleaned and analysed real-world datasets in Excel and built dashboards showing KPIs and trends using PivotTables and charts.
 
+Tableau & Power BI Dashboards
+Created interactive dashboards with filters and calculated fields to explore patterns and present insights visually.
 
-🐍 Python Data Analysis
+SQL Database Projects
+Designed relational tables and wrote SQL queries (JOINs, GROUP BY, subqueries) to extract and summarise data.
 
-Used Python with Pandas and Matplotlib to explore, clean and visualise datasets. Wrote scripts to automate repetitive data tasks.
+Python Data Analysis
+Used Pandas and Matplotlib to clean datasets, explore distributions, and automate repetitive data preparation tasks.
 
+Microsoft Azure
+Explored Azure SQL and cloud data storage concepts, building basic cloud-based data workflows.
 
-☁️ Microsoft Azure
+📬 Get in Touch
 
-Explored cloud fundamentals including data storage, Azure SQL, and cloud-based data workflows.
+LinkedIn: www.linkedin.com/in/haran-pradeep-93772724a
 
-
-📬 Get In Touch
-
-💼 LinkedIn - www.linkedin.com/in/haran-pradeep-93772724a
-🌐 Portfolio Website - haranmuttel-ops
-📧 haranmuttel@gmail.com
+Portfolio: haranmuttel-ops
+Email: haranmuttel@gmail.com
